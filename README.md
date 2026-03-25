@@ -44,6 +44,12 @@ vitest를 사용하여 작성된 단위 테스트를 실행합니다.
 npm test
 ```
 
+### GitHub Pages 배포
+
+`master` 브랜치에 push 하면 GitHub Actions가 `npm run build` 후 `dist`를 GitHub Pages에 자동 배포합니다.
+
+저장소 설정에서 `Settings > Pages > Build and deployment` 의 `Source` 를 `GitHub Actions` 로 바꿔야 합니다.
+
 ## 👨‍💻 프로그램 사용 방법
 
 ### 패턴 선택
