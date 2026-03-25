@@ -46,9 +46,9 @@ npm test
 
 ### GitHub Pages 배포
 
-`master` 브랜치에 push 하면 GitHub Actions가 `npm run build` 후 `dist`를 GitHub Pages에 자동 배포합니다.
+`master` 브랜치에 push 하면 GitHub Actions가 `npm run build` 후 결과물을 `gh-pages` 브랜치에 자동 반영합니다.
 
-저장소 설정에서 `Settings > Pages > Build and deployment` 의 `Source` 를 `GitHub Actions` 로 바꿔야 합니다.
+저장소 설정에서 `Settings > Pages > Build and deployment` 의 `Source` 를 `Deploy from a branch` 로 바꾸고, 브랜치는 `gh-pages`, 폴더는 `/ (root)` 를 선택해야 합니다.
 
 ## 👨‍💻 프로그램 사용 방법
 
